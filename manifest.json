@@ -1,0 +1,11 @@
+{
+    "name": "JavaScripter",
+    "description": "Execute JavaScript directly inside Discord with a draggable widget.",
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name": "Rik"
+        }
+    ],
+    "main": "index.js"
+}
